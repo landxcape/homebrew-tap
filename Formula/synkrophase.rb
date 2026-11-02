@@ -5,16 +5,16 @@ class Synkrophase < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/landxcape/synkrophase/releases/download/v0.8.3/synkrophase-macos-aarch64.tar.gz"
-      sha256 "3bc6296a9c167f3010d6b910bbc18404b9725f3cb8cabafe8824c95fb8394cf7"
+      url "https://github.com/landxcape/synkrophase/releases/download/v0.8.4/synkrophase-macos-aarch64.tar.gz"
+      sha256 "3f1df405c16df239ed3bab9bca068c06c99c94e8421d2fbd581dda7ee25b06bf"
     elsif Hardware::CPU.intel?
-      url "https://github.com/landxcape/synkrophase/releases/download/v0.8.3/synkrophase-macos-x86_64.tar.gz"
-      sha256 "f359d1f55a9848fb76f017b659c9e622d20131fce300aa6704ca6b27d10962b5"
+      url "https://github.com/landxcape/synkrophase/releases/download/v0.8.4/synkrophase-macos-x86_64.tar.gz"
+      sha256 "cf448a4da5c88fc44149385b444f11db9be5f3b6fe518a351dbaaea2f1545c2a"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/landxcape/synkrophase/releases/download/v0.8.3/synkrophase-linux-x86_64.tar.gz"
-      sha256 "e7fb7ee876a1582ad0c3d21e519a9d63a622c3f207e2b5a406b3df561cb84067"
+      url "https://github.com/landxcape/synkrophase/releases/download/v0.8.4/synkrophase-linux-x86_64.tar.gz"
+      sha256 "561bb2522daac1fa180728f992617bb929dcc7aa5e2218ef8f59de2aaa459978"
     end
   end
 
@@ -23,6 +23,6 @@ class Synkrophase < Formula
   end
 
   test do
-    assert_match "0.8.3", shell_output("#{bin}/synkro --version")
+    assert_match "0.8.4", shell_output("#{bin}/synkro --version")
   end
 end
