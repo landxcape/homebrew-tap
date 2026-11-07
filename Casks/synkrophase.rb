@@ -1,6 +1,6 @@
 cask "synkrophase" do
-  version "0.1.3"
-  sha256 "8249d6d70290ae644a78d8fd800a7f643ea25a12bf99ea7e4d49fb84db52de26"
+  version "0.1.4"
+  sha256 "94dee4fafa8e7405846b24728f3dae44949c137b01bff753acbf86f5747875a5"
 
   url "https://github.com/landxcape/synkrophase-gui/releases/download/v#{version}/Synkrophase-macos-arm64.zip"
   name "Synkrophase"
